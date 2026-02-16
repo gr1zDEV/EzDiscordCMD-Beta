@@ -1,0 +1,16 @@
+name: EZDiscordCmd
+main: org.ezinnovations.ezdiscordcmd.EZDiscordCmd
+version: 1.0.0
+api-version: '1.21'
+author: EZInnovations
+commands:
+  discord:
+    description: Sends the configured Discord message.
+    usage: /discord
+  ezdiscord:
+    description: EZDiscord administrative command.
+    usage: /ezdiscord reload
+permissions:
+  ezdiscord.admin:
+    description: Allows use of /ezdiscord reload
+    default: op
